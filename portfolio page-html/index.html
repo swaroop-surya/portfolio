@@ -35,17 +35,17 @@
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap"
       data-tag="font"
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       data-tag="font"
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,600;1,700;1,800;1,900&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,600;1,700;1,800;1,900&display=swap"
       data-tag="font"
     />
     <link
@@ -63,11 +63,12 @@
           <div class="home-navbar">
             <span class="Card-Heading home-heading1">Logo</span>
             <div class="home-links-container1">
-              <span class="home-link1 Navbar-Link">Home</span>
-              <span class="home-link2 Navbar-Link">About me</span>
-              <span class="home-link3 Navbar-Link">Projects</span>
-              <span class="Navbar-Link">Contact me</span>
+              <a href="#home" class="home-link1 Navbar-Link">Home</a>
+              <a href="#about" class="home-link2 Navbar-Link">About me</a>
+              <a href="#projects" class="home-link3 Navbar-Link">Projects</a>
+              <a href="#contact" class="Navbar-Link">Contact me</a>
             </div>
+            <button id="theme-toggle" class="button home-theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
             <div data-role="BurgerMenu" class="home-burger-menu">
               <svg viewBox="0 0 1024 1024" class="home-icon10">
                 <path
@@ -87,17 +88,17 @@
                 </div>
               </div>
               <div class="home-links-container2">
-                <span class="home-link5 Navbar-Link">About</span>
-                <span class="home-link6 Navbar-Link">Experience</span>
-                <span class="home-link7 Navbar-Link">Portofolio</span>
-                <span class="Navbar-Link">Contact</span>
+                <a href="#about" class="home-link5 Navbar-Link">About</a>
+                <a href="#home" class="home-link6 Navbar-Link">Experience</a>
+                <a href="#projects" class="home-link7 Navbar-Link">Portofolio</a>
+                <a href="#contact" class="Navbar-Link">Contact</a>
               </div>
             </div>
           </div>
         </div>
         <div class="home-section-separator1"></div>
         <div class="home-section-separator2"></div>
-        <div class="home-container12">
+        <div class="home-container12" id="home">
           <div class="home-hero">
             <div class="home-hero-text-container">
               <h1 class="home-heading3 Section-Heading">
@@ -187,7 +188,55 @@
             </div>
           </div>
         </div>
-        <div class="home-about">
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+          <div class="projects-header">
+            <h2 class="Section-Heading">Projects</h2>
+            <p class="Section-Text">Explore selected work. Use search and filters.</p>
+          </div>
+          <div class="projects-controls">
+            <input id="project-search" class="input" type="search" placeholder="Search projects..." aria-label="Search projects" />
+            <div class="projects-filters">
+              <button class="button filter-button" data-filter="all">All</button>
+              <button class="button filter-button" data-filter="web">Web</button>
+              <button class="button filter-button" data-filter="mobile">Mobile</button>
+              <button class="button filter-button" data-filter="design">Design</button>
+            </div>
+          </div>
+          <div id="projects-grid" class="projects-grid">
+            <article class="project-card" data-tags="web,design">
+              <img src="public/default-img.svg" alt="Project thumbnail" class="project-thumb" />
+              <h3 class="Card-Heading project-title">Marketing Site Revamp</h3>
+              <p class="Card-Text project-desc">Responsive redesign and A/B testing.</p>
+            </article>
+            <article class="project-card" data-tags="mobile">
+              <img src="public/default-img.svg" alt="Project thumbnail" class="project-thumb" />
+              <h3 class="Card-Heading project-title">Fitness Tracker App</h3>
+              <p class="Card-Text project-desc">React Native app with offline mode.</p>
+            </article>
+            <article class="project-card" data-tags="web">
+              <img src="public/default-img.svg" alt="Project thumbnail" class="project-thumb" />
+              <h3 class="Card-Heading project-title">E-commerce Checkout</h3>
+              <p class="Card-Text project-desc">Optimized funnel with analytics.</p>
+            </article>
+            <article class="project-card" data-tags="design">
+              <img src="public/default-img.svg" alt="Project thumbnail" class="project-thumb" />
+              <h3 class="Card-Heading project-title">Design System</h3>
+              <p class="Card-Text project-desc">Tokens, components, accessibility.</p>
+            </article>
+            <article class="project-card" data-tags="mobile,design">
+              <img src="public/default-img.svg" alt="Project thumbnail" class="project-thumb" />
+              <h3 class="Card-Heading project-title">Travel Companion</h3>
+              <p class="Card-Text project-desc">Itinerary planner with maps.</p>
+            </article>
+            <article class="project-card" data-tags="web">
+              <img src="public/default-img.svg" alt="Project thumbnail" class="project-thumb" />
+              <h3 class="Card-Heading project-title">Admin Dashboard</h3>
+              <p class="Card-Text project-desc">Charts, filters, role-based auth.</p>
+            </article>
+          </div>
+        </section>
+        <div class="home-about" id="about">
           <div class="home-max-content-width-container">
             <div class="home-heading-container2">
               <h1 class="Section-Heading home-text18">
@@ -447,7 +496,7 @@
           </div>
         </div>
         <div class="home-section-separator6"></div>
-        <div class="home-subscribe">
+        <div class="home-subscribe" id="contact">
           <img alt="image" src="public/default-img.svg" class="home-image2" />
           <div class="home-container27">
             <div class="home-heading-container5">
@@ -498,6 +547,8 @@
         </div>
       </div>
     </div>
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+    <script defer src="./main.js"></script>
     <script
       defer=""
       src="https://unpkg.com/@teleporthq/teleport-custom-scripts"
